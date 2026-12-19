@@ -5,9 +5,19 @@
     <link>https://illuminations82.github.io/disney-pin-news/</link>
     <description>Disney pin releases, pin trading events and collector news, gathered from pin blogs plus a hand-curated daily summary.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 17:03:13 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 21:16:50 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://illuminations82.github.io/disney-pin-news/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Limited-Release 'Avengers: Doomsday' Medallions Arrive at Walt Disney World (WDW News Today)</title>
+      <link>https://wdwnt.com/2026/12/limited-release-avengers-doomsday-medallions-arrive-at-walt-disney-world/?adt_ei=*|EMAIL|*</link>
+      <guid isPermaLink="false">https://wdwnt.com/2026/12/limited-release-avengers-doomsday-medallions-arrive-at-walt-disney-world</guid>
+      <pubDate>Sat, 19 Dec 2026 19:30:00 +0000</pubDate>
+      <category>WDW News Today</category>
+      <description>&lt;p&gt;&lt;img src="https://r2-media.wdwnt.com/2026/12/DS_DoomMedallions_MarvelHQ_group-scaled.jpg" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Limited-release Avengers: Doomsday medallions are now available at two locations in Disney Springs. Medallion machines in Super Hero Headquarters and Disney’s Pin Traders have switched out their designs for exclusive Avengers: Doomsday designs featuring both the titular villain and some of Earth’s mightiest heroes.&lt;/p&gt;&lt;p&gt;&lt;a href="https://wdwnt.com/2026/12/limited-release-avengers-doomsday-medallions-arrive-at-walt-disney-world/?adt_ei=*|EMAIL|*"&gt;Read the full article&lt;/a&gt; at WDW News Today&lt;/p&gt;</description>
+      <media:content url="https://r2-media.wdwnt.com/2026/12/DS_DoomMedallions_MarvelHQ_group-scaled.jpg" medium="image" />
+      <media:thumbnail url="https://r2-media.wdwnt.com/2026/12/DS_DoomMedallions_MarvelHQ_group-scaled.jpg" />
+    </item>
     <item>
       <title>Winnie the Pooh Etched Frames Blind Box Pin Set at BoxLunch (Disney Pins Blog)</title>
       <link>https://disneypinsblog.com/blogs/news/winnie-the-pooh-etched-frames-blind-box-pin-set-at-boxlunch</link>
@@ -1740,16 +1750,6 @@
       <description>&lt;p&gt;&lt;img src="https://cdn.shopify.com/s/files/1/0801/2103/6985/files/The_Little_Mermaid_Zara_Larsson_x_Disney_Pin_Set.jpg?v=1794258615" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Here is a look at the new The Little Mermaid Zara Larsson x Disney pin set at Complex Shop. The price is $45 and it includes three pins.&lt;/p&gt;&lt;p&gt;&lt;a href="https://disneypinsblog.com/blogs/news/the-little-mermaid-zara-larsson-x-disney-pin-set"&gt;Read the full article&lt;/a&gt; at Disney Pins Blog&lt;/p&gt;</description>
       <media:content url="https://cdn.shopify.com/s/files/1/0801/2103/6985/files/The_Little_Mermaid_Zara_Larsson_x_Disney_Pin_Set.jpg?v=1794258615" medium="image" />
       <media:thumbnail url="https://cdn.shopify.com/s/files/1/0801/2103/6985/files/The_Little_Mermaid_Zara_Larsson_x_Disney_Pin_Set.jpg?v=1794258615" />
-    </item>
-    <item>
-      <title>Moana &amp; Encanto WDI Pins at Mickey’s of Glendale (Disney Pins Blog)</title>
-      <link>https://disneypinsblog.com/blogs/news/moana-encanto-wdi-pins-at-mickey-s-of-glendale</link>
-      <guid isPermaLink="false">https://disneypinsblog.com/blogs/news/moana-encanto-wdi-pins-at-mickey-s-of-glendale</guid>
-      <pubDate>Mon, 09 Nov 2026 17:24:37 +0000</pubDate>
-      <category>Disney Pins Blog</category>
-      <description>&lt;p&gt;&lt;img src="https://cdn.shopify.com/s/files/1/0801/2103/6985/files/Moana_Encanto_WDI_Pins_at_Mickey_s_of_Glendale.png?v=1794244642" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Here is a look at the new Moana and Encanto WDI pins at Mickey’s of Glendale! This was a surprise release available starting on Monday, November 9, 2026. Exclusive to Disney Cast Members.&lt;/p&gt;&lt;p&gt;&lt;a href="https://disneypinsblog.com/blogs/news/moana-encanto-wdi-pins-at-mickey-s-of-glendale"&gt;Read the full article&lt;/a&gt; at Disney Pins Blog&lt;/p&gt;</description>
-      <media:content url="https://cdn.shopify.com/s/files/1/0801/2103/6985/files/Moana_Encanto_WDI_Pins_at_Mickey_s_of_Glendale.png?v=1794244642" medium="image" />
-      <media:thumbnail url="https://cdn.shopify.com/s/files/1/0801/2103/6985/files/Moana_Encanto_WDI_Pins_at_Mickey_s_of_Glendale.png?v=1794244642" />
     </item>
   </channel>
 </rss>
